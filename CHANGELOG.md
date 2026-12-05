@@ -2,6 +2,15 @@
 
 All notable changes to this project are recorded here. Tag annotations remain minimal; narrative detail lives in this file. For editorial reasoning behind individual additions, see [CURATION-LOG.md](CURATION-LOG.md).
 
+## v2.5 - A gate method for one skill
+
+The list told readers how to check a skill for safety. It did not say how to decide whether a skill is worth keeping. This release adds that, and re-reads every listed pack with it.
+
+- **[HOW-TO-VET-A-SKILL.md](HOW-TO-VET-A-SKILL.md)**: rate one named skill at one recorded revision against six gates (identity, rights, safety read, fit, overlap, trial), each Pass, Fail or Unknown, with no points total. A desk review settles four gates at most. The trial needs an isolated run, and a skill passes it only when it is clearly better than working with no skill.
+- **`zstvns/design-skills` added** to the pack table, filling a gap under MAKE (design craft built around one shared brand file), with its cautions in the row.
+- **Desk recheck of the listed packs**: what it showed is in the [curation log](CURATION-LOG.md) entry of 2026-12-05 (four packs ship a skill with the same name, hooks that run without the model choosing to, commercial strings inside free packs). The rows stay fact sheets for packs; they are not ratings of the skills inside.
+- **Scanner guidance rewritten** (2026-11-06) around findings and agreement between scanners, with a benchmark table.
+
 ## v2.4 - The list got shorter, and it checks itself
 
 The April awesome list was wide: seven skill packs, fifty-one deep links into individual skills, tools under every verb. Re-checked against the GitHub API on 2026-11-04, all twenty repositories were alive, but eighteen of the fifty-one deep links were dead, because maintainers rename and merge skills faster than a list is edited (one pack alone renamed seventeen skills in May). Six months of practitioner talk said the same thing about wide lists from the reader's side: skills that are "cool for about a day", repos collected "like Pokémon cards", and no marketing skill in the most-installed top ten of the largest registry. So the page was rebuilt around three jobs instead of coverage.

@@ -8,6 +8,21 @@ As the skill ecosystem grows, so does the uncertainty about how to organize it. 
 
 ---
 
+## 2026-12-05
+
+### A gate method for one skill, and design-skills added
+
+The vetting section covered security only. [HOW-TO-VET-A-SKILL.md](HOW-TO-VET-A-SKILL.md) now holds the rest: rate one named skill at one recorded revision against six gates (identity, rights, safety read, fit, overlap, trial), each Pass, Fail or Unknown, with no points total, because a total lets strengths hide a missing gate. A desk review settles four gates at most; overlap depends on what the reader has installed and the trial needs a run, so a desk review alone never clears a skill for use. The list's rows stay fact sheets for packs; they are not ratings of the skills inside.
+
+`zstvns/design-skills` joins the pack table. It fills a MAKE gap the list had: design craft (brand audit, strategy, creative and art direction, logo, design-system foundations, then web, collateral, motion and product film) built around one shared brand file. Two supporting signals stood out: each skill ships an evals file, and the contribution rules ask for a blind comparison against no skill before a behaviour change. Neither is a trial result, so neither fulfils the trial gate. Its cautions go in the row: `brand` crawls the user's site and social feeds, so the agent reads text written by strangers; `design-system` adds a line to the project's AGENTS.md or CLAUDE.md; and rights for some adapted material are not confirmed. Affiliation is stated per the July convention: the largest marketing pack has pointed to it for design work since v2.14.13, and its worked example is a full brand run for that pack author's hosted marketing agent.
+
+### What a desk recheck of the listed packs showed
+
+- Four listed packs ship a skill named `seo-audit`. Install two and both may compete for the same request; the overlap gate exists for this.
+- One pack measured its own triggering: it cut every description to under 500 characters after finding that 26 of its 53 skills appeared as bare names in Claude Code's listing, and publishes a trigger eval with a held-out prompt set. That is a supporting signal worth asking every pack for.
+- Plugins increasingly register hooks that run without the model choosing to. Among those read: one runs a script that asks for approval before named destructive tools; one runs on every file tool call, blocks reads of the plugin's own credential files, asks before edits to the agent's settings file and validates after each edit; one saves finished research briefs at the end of every session. The safety read has to include them.
+- Commercial strings keep growing inside free packs: paid partner rows, tracking links to the author's agency in all 47 skills of one pack, and skills that exist to front a paid API. In the material inspected, none is hidden; all belong in the row.
+
 ## 2026-11-06
 
 ### Scanner guidance rewritten around findings and agreement, with a benchmark table

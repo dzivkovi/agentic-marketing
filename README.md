@@ -81,6 +81,7 @@ Worked reviews and the vendor-by-verb companion live in [research/](research/REA
 | [CHANGELOG.md](CHANGELOG.md) | Release history: what shipped in each tagged version |
 | [specs/tool-review.md](specs/tool-review.md) | The 20-minute tool review procedure |
 | [AWESOME-MARKETING-SKILLS.md](AWESOME-MARKETING-SKILLS.md) | A short, checked list of marketing skill packs, vendor agent surfaces and free tools, by verb, with a section on how to vet a skill |
+| [HOW-TO-VET-A-SKILL.md](HOW-TO-VET-A-SKILL.md) | The gate method: rate one skill at one revision as pass, fail or unknown, then try it against no skill |
 | [scripts/check_links.py](scripts/check_links.py) | Re-checks every GitHub link in the list against the live API (stars, last push, dead paths) and writes a dated report |
 | [CURATION-LOG.md](CURATION-LOG.md) | Editorial journal behind the list: caveats, gaps, patterns, open questions |
 | [research/](research/README.md) | Dated evidence: worked tool reviews, the vendor-by-verb companion, practitioner corpus studies |
